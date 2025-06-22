@@ -62,13 +62,13 @@ const Index = () => {
             </div>
             
             <div className="text-center mb-8 sm:mb-12">
-              <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold mb-4 animate-fade-in font-playfair bg-gradient-to-r from-blue-400 via-purple-500 to-cyan-400 bg-clip-text text-transparent">
+              <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold mb-4 animate-fade-in font-orbitron bg-gradient-to-r from-blue-400 via-purple-500 to-cyan-400 bg-clip-text text-transparent tracking-tight">
                 Car Loan Calculator
               </h1>
               
               <div className="max-w-4xl mx-auto">
                 <TypewriterEffectCycling 
-                  className="text-slate-600 dark:text-slate-300 animate-fade-in font-inter" 
+                  className="text-slate-600 dark:text-slate-300 animate-fade-in font-space-grotesk text-lg sm:text-xl md:text-2xl font-medium tracking-wide" 
                   words={words}
                   typeSpeed={100}
                   deleteSpeed={50}
@@ -79,7 +79,7 @@ const Index = () => {
               
               <div className="flex justify-center items-center mt-6 animate-fade-in">
                 <div className="bg-white/80 dark:bg-white/10 backdrop-blur-xl rounded-xl p-4 sm:p-6 border border-slate-300/30 dark:border-white/20 shadow-2xl transition-all duration-300">
-                  <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-sm sm:text-base">
+                  <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-sm sm:text-base font-outfit">
                     <span className="font-semibold text-blue-600 dark:text-blue-300">30% Down Payment</span>
                     <span className="hidden sm:inline text-slate-500 dark:text-slate-400">•</span>
                     <span className="font-semibold text-purple-600 dark:text-purple-300">5 Years Loan</span>
