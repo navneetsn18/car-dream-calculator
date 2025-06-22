@@ -1,8 +1,7 @@
-
 {
-  "name": "Car Loan Calculator",
-  "short_name": "Car Calculator",
-  "description": "Calculate car loan affordability using the 30-5-15 rule",
+  "name": "AutoFinance Pro",
+  "short_name": "AutoFinance",
+  "description": "Smart car loan calculator using the 30-5-15 rule for financial wisdom",
   "start_url": "/",
   "scope": "/",
   "id": "/?homescreen=1",
@@ -11,6 +10,12 @@
   "theme_color": "#3b82f6",
   "orientation": "portrait-primary",
   "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable any"
+    },
     {
       "src": "/icon-192.png",
       "sizes": "192x192",
@@ -31,14 +36,14 @@
       "short_name": "Calculate",
       "description": "Start calculating your car loan affordability",
       "url": "/?shortcut=calculate",
-      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+      "icons": [{ "src": "/icon.svg", "sizes": "any" }]
     },
     {
       "name": "Comparison",
       "short_name": "Compare",
       "description": "Compare different loan scenarios",
       "url": "/?shortcut=compare",
-      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+      "icons": [{ "src": "/icon.svg", "sizes": "any" }]
     }
   ],
   "screenshots": [
