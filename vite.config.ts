@@ -106,7 +106,6 @@ export default defineConfig(({ mode }) => ({
       }
     })
   ].filter(Boolean),
-  base: '/car-dream-calculator/',
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
