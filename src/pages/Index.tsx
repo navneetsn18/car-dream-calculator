@@ -3,6 +3,7 @@ import ThemeToggle from '@/components/ThemeToggle';
 import BackgroundGrid from '@/components/BackgroundGrid';
 import { ThemeProvider } from '@/contexts/ThemeContext';
 import { TypewriterEffectCycling } from "@/components/ui/typewriter-effect";
+import RuleExplanation from '@/components/RuleExplanation';
 
 const Index = () => {
   const words = [
@@ -91,6 +92,7 @@ const Index = () => {
             </div>
             
             <CarLoanCalculator />
+            <RuleExplanation />
           </div>
         </div>
       </div>
