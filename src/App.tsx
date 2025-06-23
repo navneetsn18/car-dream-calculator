@@ -9,11 +9,13 @@ import { ThemeProvider } from '@/contexts/ThemeContext';
 import { AdSenseProvider } from '@/contexts/AdSenseContext';
 import { PWAUpdatePrompt } from '@/components/PWAUpdatePrompt';
 import CookieConsentBanner from '@/components/CookieConsentBanner';
+import { SpeedInsights } from "@vercel/speed-insights/react"
 
 const queryClient = new QueryClient();
 
 const App = () => (
   <ThemeProvider>
+    <SpeedInsights />
     <AdSenseProvider>
       <QueryClientProvider client={queryClient}>
         <TooltipProvider>
