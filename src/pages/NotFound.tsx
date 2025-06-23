@@ -1,3 +1,5 @@
+// IMPORTANT: Do NOT render any ad components on this page.
+// AdSense policy prohibits ads on low-content or error pages like 404.
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
 

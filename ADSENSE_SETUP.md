@@ -2,6 +2,13 @@
 
 This project includes a complete Google AdSense integration with GDPR compliance features. Follow these steps to set up AdSense for your car loan calculator.
 
+# AdSense Policy Compliance
+
+**IMPORTANT:**
+- Never render Google AdSense ads on pages without substantial publisher content (e.g., 404, under construction, navigation-only, or alert-only pages).
+- Only render ads on content-rich pages that provide value to users.
+- This is required to comply with AdSense Program Policies and avoid violations.
+
 ## Features Implemented
 
 ✅ **Production-only loading**: Ads only load in production builds  

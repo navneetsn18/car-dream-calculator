@@ -186,15 +186,15 @@ const CarLoanCalculator = () => {
           />
         </div>
         {/* Ad between input cards and results */}
-        <RectangleAd className="my-6" />
+        <RectangleAd className="my-6" show={true} />
         {/* Ad between input cards and results */}
-        <RectangleAd className="my-6" />
+        <RectangleAd className="my-6" show={true} />
         {/* Ad between input cards and results */}
-        <RectangleAd className="my-6" />
+        <RectangleAd className="my-6" show={true} />
       </div>
 
       {/* Banner ad under results */}
-      <BannerAd className="mt-6" />
+      <BannerAd className="mt-6" show={true} />
     </div>
   );
 };

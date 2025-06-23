@@ -3,11 +3,11 @@ import GoogleAdSense from './GoogleAdSense';
 import { useAdSense } from '@/contexts/AdSenseContext';
 
 // Banner Ad Component (for under results)
-export const BannerAd: React.FC<{ className?: string }> = ({ className }) => {
+export const BannerAd: React.FC<{ className?: string; show?: boolean }> = ({ className, show = true }) => {
   const { hasConsentForAds, isConsentLoaded } = useAdSense();
 
-  // Don't render if consent is not loaded yet or user declined
-  if (!isConsentLoaded || !hasConsentForAds) {
+  // Don't render if consent is not loaded yet, user declined, or show is false
+  if (!isConsentLoaded || !hasConsentForAds || !show) {
     return null;
   }
 
@@ -25,11 +25,11 @@ export const BannerAd: React.FC<{ className?: string }> = ({ className }) => {
 };
 
 // Rectangle Ad Component (for between cards)
-export const RectangleAd: React.FC<{ className?: string }> = ({ className }) => {
+export const RectangleAd: React.FC<{ className?: string; show?: boolean }> = ({ className, show = true }) => {
   const { hasConsentForAds, isConsentLoaded } = useAdSense();
 
-  // Don't render if consent is not loaded yet or user declined
-  if (!isConsentLoaded || !hasConsentForAds) {
+  // Don't render if consent is not loaded yet, user declined, or show is false
+  if (!isConsentLoaded || !hasConsentForAds || !show) {
     return null;
   }
 
@@ -51,11 +51,12 @@ export const ResponsiveAd: React.FC<{
   adSlot: string;
   className?: string;
   minHeight?: string;
-}> = ({ adSlot, className, minHeight = '100px' }) => {
+  show?: boolean;
+}> = ({ adSlot, className, minHeight = '100px', show = true }) => {
   const { hasConsentForAds, isConsentLoaded } = useAdSense();
 
-  // Don't render if consent is not loaded yet or user declined
-  if (!isConsentLoaded || !hasConsentForAds) {
+  // Don't render if consent is not loaded yet, user declined, or show is false
+  if (!isConsentLoaded || !hasConsentForAds || !show) {
     return null;
   }
 
